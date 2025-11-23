@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<head>
+    <title>Color Changer</title>
+    <style>
+        body.Red {
+color: red;
+        }
+        body.Orange{
+            color: orange;
+        }
+        body.Yellow{
+            color: yellow;
+        }
+        body.Green{
+            color: green;
+        }
+                body.Pink{
+            color: pink;
+        }
+                body.Blue{
+            color: blue;
+        }
+                body.Purple{
+            color: purple;
+        }
+                body.Brown{
+            color: brown;
+        }
+    </style>
+</head>
+<body>
+    <p id="line">I am the Color Changing text</p>
+    <button onclick="red()">Red</button>
+    <button onclick="orange()">Orange</button>
+    <button onclick="yellow()">Yellow</button>
+    <button onclick="green()">Green</button>
+    <button onclick="pink()">Pink</button>
+    <button onclick="blue()">Blue</button>
+    <button onclick="purple()">Purple</button>
+    <button onclick="brown()">Brown</button>
+    <script>
+function red() {
+    document.getElementById("line").innerHTML = "I turned red"
+    document.body.className="Red"
+} 
+function orange() {
+        document.getElementById("line").innerHTML = "I turned orange"
+        document.body.className ="Orange"
+    }
+    function yellow() {
+            document.getElementById("line").innerHTML = "I turned yellow"
+            document.body.className ="Yellow"
+        }
+        function green() {
+                document.getElementById("line").innerHTML = "I turned green"
+                document.body.className ="Green"
+            }
+            function pink() {
+                    document.getElementById("line").innerHTML = "I turned pink"
+                    document.body.className ="Pink"
+                }
+                function blue() {
+                        document.getElementById("line").innerHTML = "I turned blue"
+                        document.body.className ="Blue"
+                    }
+                    function purple() {
+                            document.getElementById("line").innerHTML = "I turned purple"
+                            document.body.className ="Purple"
+                        }
+    function brown() {
+        document.getElementById("line").innerHTML = "I turned brown"
+        document.body.className ="Brown"
+    }
+</script>
+</body>
+    </html>
